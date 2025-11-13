@@ -1,0 +1,243 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    height: 100vh;
+
+}
+
+.face {
+    font-size: 30px;
+    display: flex;
+    gap: 25px;
+    padding: 9px 20px;
+
+}
+
+.facebook {
+    position: absolute;
+    right: 0;
+    padding: 0 20px;
+    color: blue;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    padding: 20px 20px 10px 20px;
+    flex-direction: row-reverse;
+    border-bottom: 3px solid rgb(165, 164, 164);
+
+}
+
+/* .navbar:hover{
+color: blue;
+border-bottom: 2px solid blue;
+} */
+.navbar :nth-child(1):hover {
+    color: blue;
+    /* border-bottom: 5px solid blue; */
+
+
+}
+
+.navbar :nth-child(2):hover {
+    color: blue;
+
+
+}
+
+.navbar :nth-child(3):hover {
+    color: blue;
+    /* border-bottom: 5px solid blue;
+   */
+}
+
+.navbar :nth-child(4):hover {
+    color: blue;
+    /* border-bottom: 5px solid blue; */
+
+}
+
+.navbar :nth-child(5):hover {
+    color: blue;
+    /* border-bottom: 5px solid blue; */
+
+}
+
+.navbar :nth-child(6):hover {
+    color: blue;
+    /* border-bottom: 5px solid blue; */
+
+
+}
+
+section .input {
+    font-size: 40px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 10px;
+    border-bottom: 5px solid rgb(158, 155, 155);
+}
+
+section .input input {
+    display: flex;
+    width: 80%;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0 15px;
+    border-color: rgb(76, 79, 78);
+}
+
+section .input i {
+    color: rgb(10, 198, 60);
+}
+
+input::placeholder {
+    padding: 3px;
+    display: flex;
+    position: absolute;
+    right: 20px;
+}
+
+.input img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50% 50%;
+    margin-left: 10px;
+}
+
+.img {
+
+    height: 200px;
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 9px 10px 10px 20px;
+    border-bottom: 5px solid;
+    width: 100%;
+
+
+
+}
+
+.img :nth-child(2) {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.img :nth-child(1) {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.img :nth-child(3) {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.bost img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50% 50%;
+    margin-left: 10px;
+    margin: 30px 35px;
+    position: fixed;
+    right: 0px;
+}
+
+.bost {
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+}
+
+.bost h3 {
+    margin-left: 10px;
+    margin: 40px 30px;
+    position: fixed;
+    right: 60px;
+    text-transform: uppercase;
+}
+
+.bost p {
+
+    color: #000000;
+    display: inline-block;
+    position: fixed;
+     margin-left: 10px;
+    margin: 90px 20px;
+    
+    
+}
+@media screen and (max-width:600px) {
+    .face {
+        font-size: 20px;
+        gap: 15px;
+        padding: 5px 10px;
+
+    }
+
+    .navbar {
+        font-size: 20px;
+        padding: 10px 10px 5px 10px;
+
+    }
+
+    section .input {
+        font-size: 25px;
+        padding: 10px 5px;
+
+    }
+
+    section .input input {
+        height: 30px;
+    }
+
+    .img {
+        height: 150px;
+        width: 80px;
+        gap: 5px;
+        padding: 5px 5px 5px 10px;
+
+    }
+
+    .img :nth-child(2) {
+        width: 80px;
+
+    }
+
+    .img :nth-child(1) {
+        width: 80px;
+
+    }
+
+    .img :nth-child(3) {
+        width: 80px;
+
+    }
+
+    .bost img {
+        width: 30px;
+        height: 30px;
+        margin: 20px 25px;
+    }
+
+    .bost h3 {
+        margin: 20px 30px;
+        right: 50px;
+        font-size: 14px;
+    }
+
+    .bost p {
+        font-size: 12px;
+        margin: 60px 10px;
+
+    }
+}
